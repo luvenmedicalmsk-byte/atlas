@@ -1031,7 +1031,7 @@ letter-spacing:.2em;text-transform:uppercase;color:var(--acc2);margin-bottom:3px
 @media (prefers-reduced-motion:reduce){.lpan.mfc,.csc.mfc:not(.tcard):not(.sub),.rc.mfc{animation:none;transform:none}}
 </style><script>(function(){
 function go(){var C=[].slice.call(document.querySelectorAll('.lpan,.csc:not(.tcard):not(.sub),.rc'));if(!C.length||!('IntersectionObserver' in window))return;
-var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mfc',e.isIntersecting)})},{rootMargin:'-42% 0px -42% 0px',threshold:0});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle('mfc',e.isIntersecting&&!e.target.classList.contains('zqx'))})},{rootMargin:'-42% 0px -42% 0px',threshold:0});
 C.forEach(function(c){io.observe(c)})}
 if(document.readyState!=='loading')go();else document.addEventListener('DOMContentLoaded',go)})();</script><style id="accfold">
 .zqx>.zqh{cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent;user-select:none}
@@ -1058,6 +1058,11 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 .tabs3 button.on{color:#0A0904;background:var(--acc2);border-color:var(--acc2)}
 .tpane{display:none;animation:tpin .35s ease}.tpane.on{display:block}
 @keyframes tpin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.csc.zqx{border-radius:12px!important}
+.csc.zqx>.zqh{padding-right:54px!important}
+.csc.zqx>.zqh::after{right:24px}
+.zqt>.zqh::after{right:6px}
+.csc.zqx.open,.acw.open{border-color:rgba(255,255,255,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 0 0 .5px rgba(255,255,255,.14),0 10px 26px rgba(0,0,0,.45)!important;background:linear-gradient(180deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.03) 56px,rgba(255,255,255,0) 57px),linear-gradient(180deg,#22242B 0,#131419 100%)!important}
 </style><script>(function(){
 function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!=null)e.innerHTML=h;return e}
 function arm(box,g){var h=box.querySelector(':scope>.zqh');h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded','false');
