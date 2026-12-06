@@ -1130,4 +1130,14 @@ function mark(){document.querySelectorAll('#bgsw [data-v]').forEach(function(b){
 document.querySelectorAll('#bgsw [data-v]').forEach(function(b){b.onclick=function(){set(+b.dataset.v)}});
 document.querySelectorAll('#bgsw [data-o]').forEach(function(b){b.onclick=function(){op=Math.max(0,Math.min(.9,op-(+b.dataset.o)*.1));ov.style.setProperty('--o',op)}});
 addEventListener('resize',fit);var q=+(new URLSearchParams(location.search).get('bg')||1);set(q);
-})();</script></body></html>
+})();</script><style id="mapfix2">
+.topoffer{background:#07070B!important}
+.topoffer .hoffer{background:#0A1519!important}
+.tabs3 button{border-color:rgba(230,201,138,.55)!important;background:rgba(7,7,11,.75)!important;color:#F2F2F7!important}
+.tabs3 button.on{background:var(--acc2)!important;color:#0A0904!important}
+.chips span,.lpl span,.acw,.csc.zqx,.zqt,.tdir,.dm,.fpl,.rnfpl{border-color:rgba(230,201,138,.45)!important}
+.chips span,.lpl span{background:rgba(7,7,11,.72)!important}
+.acw,.csc.zqx{background-color:rgba(9,9,14,.82)!important}
+.csc{background-color:rgba(9,9,14,.82)}
+.zqt{border-bottom-color:rgba(230,201,138,.35)!important}
+</style></body></html>
