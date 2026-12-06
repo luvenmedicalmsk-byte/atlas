@@ -1107,4 +1107,23 @@ if(document.readyState!=='loading')go();else document.addEventListener('DOMConte
 <style id="accitemhl">.stp{transition:background .35s,box-shadow .35s;border-radius:4px}.stp>.zqx.zqt{border-bottom:0}.stp.stp-on{border-color:rgba(255,255,255,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 0 0 .5px rgba(255,255,255,.14),0 10px 26px rgba(0,0,0,.45)!important;background:linear-gradient(180deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.03) 56px,rgba(255,255,255,0) 57px),linear-gradient(180deg,#22242B 0,#131419 100%)!important;padding-left:14px;padding-right:14px;margin-left:-14px;margin-right:-14px}.tdir.zqx,.dm.zqx{transition:background .35s,box-shadow .35s;border-radius:4px}.tdir.zqx.open,.dm.zqx.open{border-color:rgba(255,255,255,.22)!important;box-shadow:inset 0 1px 0 rgba(255,255,255,.30),inset 0 0 0 .5px rgba(255,255,255,.14),0 10px 26px rgba(0,0,0,.45)!important;background:linear-gradient(180deg,rgba(255,255,255,.10) 0,rgba(255,255,255,.03) 56px,rgba(255,255,255,0) 57px),linear-gradient(180deg,#22242B 0,#131419 100%)!important}.tdir.zqx.open,.dm.zqx.open{padding-left:12px!important;padding-right:12px!important}</style><script id="stpclick">(function(){function go(){document.querySelectorAll('.stp').forEach(function(st){var box=st.querySelector(':scope>.zqx');if(!box)return;var h=box.querySelector(':scope>.zqh');st.style.cursor='pointer';
 st.addEventListener('click',function(e){if(h.contains(e.target))return;if(box.querySelector(':scope>.zqb').contains(e.target)&&box.classList.contains('open'))return;h.click()});
 new MutationObserver(function(){st.classList.toggle('stp-on',box.classList.contains('open'))}).observe(box,{attributes:true,attributeFilter:['class']})})}
-if(document.readyState!=='loading')setTimeout(go,0);else document.addEventListener('DOMContentLoaded',function(){setTimeout(go,0)})})();</script></body></html>
+if(document.readyState!=='loading')setTimeout(go,0);else document.addEventListener('DOMContentLoaded',function(){setTimeout(go,0)})})();</script><style id="mapbg-css">html{background:#07070B}body{background-color:transparent!important}
+#mapbg{position:fixed;inset:0;z-index:-1;overflow:hidden;background:#07070B;pointer-events:none}
+#mapbg .g{position:absolute;left:50%;top:50%;display:grid;grid-template-columns:repeat(4,1fr);transform:translate(-50%,-50%)}
+#mapbg img{display:block;width:100%;height:auto}
+#mapbg .ov{position:absolute;inset:0;background:rgba(7,7,11,.08)}</style>
+<div id="mapbg" aria-hidden="true"><div class="g"></div><div class="ov"></div></div>
+<script>(function(){var bg=document.getElementById('mapbg'),g=bg.querySelector('.g');
+var U='https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/VIIRS_Black_Marble/default/2016-01-01/GoogleMapsCompatible_Level8/{z}/{y}/{x}.png';
+[1,2,3,4].forEach(function(y){[3,4,5,6].forEach(function(x){var i=new Image();i.alt='';i.decoding='async';i.src=U.replace('{z}',3).replace('{x}',x).replace('{y}',y);g.appendChild(i)})});
+function fit(){g.style.width=(Math.max(innerWidth,innerHeight)*1.15)+'px'}fit();addEventListener('resize',fit)})();</script><style id="mapfix2">
+.topoffer{background:#07070B!important}
+.topoffer .hoffer{background:#0A1519!important}
+.tabs3 button{border-color:rgba(230,201,138,.55)!important;background:rgba(7,7,11,.75)!important;color:#F2F2F7!important}
+.tabs3 button.on{background:var(--acc2)!important;color:#0A0904!important}
+.chips span,.lpl span,.acw,.csc.zqx,.zqt,.tdir,.dm,.fpl,.rnfpl{border-color:rgba(230,201,138,.45)!important}
+.chips span,.lpl span{background:rgba(7,7,11,.72)!important}
+.acw,.csc.zqx{background-color:rgba(9,9,14,.82)!important}
+.csc{background-color:rgba(9,9,14,.82)}
+.zqt{border-bottom-color:rgba(230,201,138,.35)!important}
+</style></body></html>
